@@ -42,3 +42,11 @@
 .markdown strong {
   color: black;
 }
+
+/* Utility to clamp text to 2 lines (used by search results) */
+.truncate-2-lines {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
