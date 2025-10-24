@@ -1,5 +1,8 @@
 <h1 align="center"> Web Club Website </h1>
 
+## Video Demo for the PR task 1
+- [Demo](https://drive.google.com/file/d/16ysS3rHTp1kg1zh35o8LqL_lOXdxOxqw/view?usp=sharing)
+
 ## Tech Stack 🧰
 
 <li>Frontend</li>
