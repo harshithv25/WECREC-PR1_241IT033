@@ -116,7 +116,7 @@ function getLink(obj) {
         case "Achievement":
             return `/achievements/${slug}`;
         case "Member":
-            return `/members/${slug}`;
+            return `/members`;
         case "FAQ":
             return `/faqs/${slug}`;
         default:
